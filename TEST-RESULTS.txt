@@ -1,0 +1,24 @@
+PASS: invalid product ID
+PASS: blank product name
+PASS: negative price
+PASS: fractional cent
+PASS: null price
+PASS: blank customer name
+PASS: null cart product
+PASS: exact decimal sum
+PASS: remove one duplicate and preserve order
+PASS: missing product removal
+PASS: order snapshot and total survive cart clearing
+PASS: order list is read-only
+PASS: empty order rejected
+PASS: cannot skip shipping
+PASS: shipping and cancellation rule
+PASS: delivery is terminal
+PASS: cancellation is terminal
+PASS: cart capacity
+PASS: EOF before name
+PASS: EOF during product selection
+PASS: invalid input session completes
+PASS: invalid input feedback
+PASS: multiple orders, cancellation, checkout, delivery and exit
+23 checks passed.
